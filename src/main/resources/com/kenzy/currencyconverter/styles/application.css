@@ -1,0 +1,149 @@
+.root {
+    -fx-font-family: "Rubik";
+    -fx-font-size: 14px;
+    -fx-background-color: #E3E3E3;
+}
+
+.currency-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 28px;
+    -fx-padding: 24px;
+    -fx-spacing: 12px;
+}
+
+.currency-selector {
+    -fx-background-color: #102422;
+    -fx-background-radius: 40px;
+    -fx-text-fill: white;
+    -fx-font-family: "Rubik";
+    -fx-font-size: 18px;
+    -fx-padding: 10px 6px;
+    -fx-cursor: hand;
+}
+
+.currency-selector-usd {
+    -fx-graphic: url("../../../../images/flags/USD.png");
+    -fx-graphic-text-gap: 8px;
+    -fx-content-display: LEFT;
+}
+
+.amount-input {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-font-family: "Rubik";
+    -fx-font-size: 36px;
+    -fx-text-fill: #102622;
+    -fx-alignment: center-right;
+}
+
+.swap-button {
+    -fx-background-color: #A8E635;
+    -fx-background-radius: 50%;
+    -fx-border-color: #E0E0E0;
+    -fx-border-width: 4px;
+    -fx-border-radius: 50%;
+
+    -fx-min-width: 52px;
+    -fx-min-height: 52px;
+    -fx-pref-width: 52px;
+    -fx-pref-height: 52px;
+    -fx-max-width: 52px;
+    -fx-max-height: 52px;
+
+    -fx-translate-y: 0px;
+
+    -fx-text-fill: #102521;
+    -fx-font-family: "Rubik";
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.last-update-title {
+    -fx-font-family: "Rubik";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #102521;
+}
+
+.last-update-time {
+    -fx-font-family: "Rubik";
+    -fx-font-size: 13px;
+    -fx-text-fill: #102521;
+}
+
+.last-update-rate {
+    -fx-font-family: "Rubik";
+    -fx-font-size: 28px;
+    -fx-text-fill: #102521;
+}
+
+.last-update-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18px;
+    -fx-padding: 10px 16px;
+    -fx-spacing: 12px;
+    -fx-translate-y: -10px;
+}
+
+.exchange-settings-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18px;
+    -fx-padding: 8px 16px;
+    -fx-spacing: 12px;
+    -fx-translate-y: -20px;
+}
+
+.label-settings-title {
+    -fx-font-family: "Rubik";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #102521;
+}
+
+.label-settings-desc {
+    -fx-font-family: "Rubik";
+    -fx-font-size: 12px;
+    -fx-text-fill: #102521;
+}
+
+.set-rate-button {
+    -fx-background-color: #102521;
+    -fx-background-radius: 8px;
+    -fx-font-family: "Rubik";
+    -fx-font-weight: normal;
+    -fx-font-size: 13px;
+    -fx-text-fill: #FFFFFF;
+}
+
+.label-live {
+    -fx-translate-y: -30px;
+}
+
+.live-exchange-rate {
+    -fx-font-family: "Rubik";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #102521;
+}
+
+.currency-exchange-rates {
+    -fx-translate-y: -40px;
+}
+
+.exchange-rate-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18px;
+    -fx-padding: 8px;
+    -fx-spacing: 10px;
+    -fx-alignment: center;
+}
+
+.slide-exchange-rate {
+    -fx-background-color: #E0E0E0;
+    -fx-background-radius: 8px;
+    -fx-font-family: "Rubik";
+    -fx-font-weight: normal;
+    -fx-font-size: 13px;
+    -fx-text-fill: #FFFFFF;
+}

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.control.ScrollPane?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="600.0" style="-fx-background-color: E0E0E0;" stylesheets="@../styles/application.css" xmlns="http://javafx.com/javafx/21.0.3-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.kenzy.currencyconverter.controller.ConverterController">
+   <center>
+      <VBox alignment="TOP_CENTER" prefWidth="100.0" spacing="20.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="24.0" left="94.0" right="94.0" top="24.0" />
+         </padding>
+         <children>
+            <Label text="Konversi Mata Uang" textFill="#102422">
+               <font>
+                  <Font name="Rubik Bold" size="24.0" />
+               </font>
+            </Label>
+            <StackPane prefHeight="150.0" prefWidth="200.0">
+               <children>
+                  <VBox prefHeight="200.0" prefWidth="100.0" spacing="10.0">
+                     <children>
+                        <VBox prefHeight="180.0" prefWidth="600.0" styleClass="currency-card">
+                           <children>
+                              <Label text="From">
+                                 <font>
+                                    <Font name="Rubik Regular" size="16.0" />
+                                 </font>
+                              </Label>
+                              <HBox alignment="CENTER_LEFT" prefHeight="90.0" prefWidth="552.0" spacing="20.0">
+                                 <children>
+                                    <Button fx:id="fromCurrencyButton" graphicTextGap="6.0" mnemonicParsing="false" onAction="#handleSelectFromCurrency" prefHeight="40.0" prefWidth="140.0" styleClass="currency-selector" text="USD ▾">
+                                       <font>
+                                          <Font name="Rubik Regular" size="17.0" />
+                                       </font>
+                                    </Button>
+                                    <TextField fx:id="fromAmountField" alignment="CENTER_RIGHT" prefHeight="60.0" prefWidth="250.0" promptText="100" styleClass="amount-input" />
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+                        <VBox prefWidth="600.0" styleClass="currency-card">
+                           <children>
+                              <Label text="To">
+                                 <font>
+                                    <Font name="Rubik Regular" size="16.0" />
+                                 </font>
+                              </Label>
+                              <HBox alignment="CENTER_LEFT" prefHeight="90.0" prefWidth="552.0" spacing="20.0">
+                                 <children>
+                                    <Button fx:id="toCurrencyButton" graphicTextGap="6.0" mnemonicParsing="false" onAction="#handleSelectToCurrency" prefHeight="40.0" prefWidth="140.0" styleClass="currency-selector" text="IDR ▾">
+                                       <font>
+                                          <Font name="Rubik Regular" size="17.0" />
+                                       </font>
+                                    </Button>
+                                    <TextField fx:id="toAmountField" alignment="CENTER_RIGHT" prefHeight="60.0" prefWidth="250.0" promptText="100" styleClass="amount-input" />
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+                     </children>
+                  </VBox>
+                  <Button fx:id="swapButton" alignment="CENTER" mnemonicParsing="false" onAction="#handleSwapAction" styleClass="swap-button" text="⇅">
+                     <StackPane.margin>
+                        <Insets />
+                     </StackPane.margin>
+                  </Button>
+               </children>
+            </StackPane>
+            <HBox alignment="CENTER_LEFT" prefHeight="60.0" styleClass="last-update-card">
+               <children>
+                  <VBox alignment="CENTER_LEFT" prefHeight="250.0" spacing="2.0">
+                     <children>
+                        <Label styleClass="last-update-title" text="Last Update" />
+                        <Label styleClass="last-update-time" text="Oct 26, 12:00  WIB" />
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER_RIGHT" prefHeight="200.0" prefWidth="100.0" HBox.hgrow="ALWAYS">
+                     <children>
+                        <Label alignment="TOP_LEFT" styleClass="last-update-rate" text="1 USD = 18,116 IDR" />
+                     </children>
+                  </VBox>
+               </children>
+               <padding>
+                  <Insets bottom="10.0" left="16.0" right="16.0" top="10.0" />
+               </padding>
+            </HBox>
+            <HBox alignment="CENTER_LEFT" prefHeight="60.0" styleClass="exchange-settings-card">
+               <children>
+                  <VBox alignment="CENTER_LEFT" spacing="2.0">
+                     <children>
+                        <Label styleClass="label-settings-title" text="Pengaturan Kurs" />
+                        <Label styleClass="label-settings-desc" text="Atur kurs manual atau Kembalikan nilai default" />
+                     </children>
+                  </VBox>
+                  <Button alignment="CENTER_RIGHT" 
+                    mnemonicParsing="false" 
+                    onAction="#handleSetRateAction" 
+                    styleClass="set-rate-button" 
+                    text="Atur Kurs ❯" />
+               </children>
+               <padding>
+                  <Insets bottom="10.0" left="16.0" right="16.0" top="10.0" />
+               </padding>
+            </HBox>
+            <HBox alignment="CENTER_LEFT" styleClass="label-live">
+               <children>
+                  <HBox>
+                     <children>
+                        <Label styleClass="live-exchange-rate" text="Live  Exchange Rate">
+                           <HBox.margin>
+                              <Insets left="8.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                  </HBox>
+               </children>
+            </HBox>
+         </children>
+         <BorderPane.margin>
+            <Insets top="20.0" />
+         </BorderPane.margin>
+      </VBox>
+   </center>
+<bottom>
+   <HBox alignment="CENTER" prefHeight="115.0" spacing="8.0" styleClass="currency-exchange-rates" BorderPane.alignment="CENTER">
+      <children>
+         <!-- Tombol Navigasi Manual Kiri -->
+         <Button fx:id="scrollLeftButton" mnemonicParsing="false" onAction="#handleScrollLeft" text="❮" />
+         
+         <!-- ScrollPane Wadah Carousel -->
+         <ScrollPane fx:id="ratesScrollPane" fitToHeight="true" hbarPolicy="NEVER" prefViewportWidth="430.0" style="-fx-background-color: transparent; -fx-background: transparent;" vbarPolicy="NEVER">
+            <content>
+               <!-- HBox Tempat Semua Kartu Berada -->
+               <HBox fx:id="cardsContainer" alignment="CENTER_LEFT" spacing="12.0">
+                  <padding>
+                     <Insets bottom="6.0" left="6.0" right="6.0" top="6.0" />
+                  </padding>
+               </HBox>
+            </content>
+         </ScrollPane>
+
+         <!-- Tombol Navigasi Manual Kanan -->
+         <Button fx:id="scrollRightButton" mnemonicParsing="false" onAction="#handleScrollRight" text="❯" />
+      </children>
+      <padding>
+         <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+      </padding>
+   </HBox>
+</bottom>
+</BorderPane>

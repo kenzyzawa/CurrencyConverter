@@ -1,0 +1,6 @@
+com/kenzy/currencyconverter/CurrencyConverter.class
+com/kenzy/currencyconverter/service/ExchangeRateService.class
+com/kenzy/currencyconverter/model/Currency.class
+com/kenzy/currencyconverter/controller/ConverterController$1.class
+com/kenzy/currencyconverter/CurrencyConverterApp.class
+com/kenzy/currencyconverter/controller/ConverterController.class
